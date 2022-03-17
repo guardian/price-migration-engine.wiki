@@ -83,3 +83,22 @@ This collection should give enough data to determine the date and amount of pric
 }
 ```
 
+## URLs
+
+### Prod
+url  
+https://rest.zuora.com  
+accessTokenUrl  
+https://rest.zuora.com/oauth/token
+
+### Code/Dev
+url  
+https://rest.apisandbox.zuora.com  
+accessTokenUrl  
+https://rest.apisandbox.zuora.com/oauth/token
+
+### Central sandbox
+url  
+https://rest.test.zuora.com  
+accessTokenUrl  
+https://rest.test.zuora.com/oauth/token
