@@ -22,7 +22,7 @@ For our Newspaper Delivery product, we have rate plans for each selection of day
 
 #### product rate plan charges
 
-Each rate plan contains one or more product rate plan charges, this is simply the price associated to the rateplan.
+Each rate plan contains one or more product rate plan charges, which contains the price and currency.
 
 I believe the reason there can be multiple charges is for de-duplication in the database and re-use of different charges in different plans, e.g.: for our Newspaper Delivery product, we have a charge for each day of the week. Then, each product rateplan will have the charge for the neccessary days assigned to it.
 
