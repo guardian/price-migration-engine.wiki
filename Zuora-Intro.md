@@ -10,7 +10,7 @@ Prod: zuora.com
 
 ## The Product Catalog
 
-The [product catalog](https://www.zuora.com/apps/Product.do?menu=Z-Billing) contains all the products The Guardian offers like Digital subscription, Guardian Weekly, Newspaper Vouchers, recurring contributions, etc. The products can be purchased either through the [support website](https://support.theguardian.com/uk/support) or by phoning into the call centre and having a CSR (customer service representative) place the order via Salesforce.
+The [product catalog](https://www.zuora.com/apps/Product.do?menu=Z-Billing) contains all the products The Guardian offers like Digital subscription, Guardian Weekly, Newspaper Vouchers, recurring contributions, etc. The products can be purchased either through the [support website](https://support.theguardian.com/uk/support) or by phoning into the call centre and having a CSR (customer service representative) place the order via Salesforce [link to salesforce UI maybe and what a CSR sees?].
 
 ### Product rate plans
 
