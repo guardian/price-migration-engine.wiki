@@ -16,15 +16,15 @@ The [product catalog](https://www.zuora.com/apps/Product.do?menu=Z-Billing) cont
 
 Each product contains one or more product rate plans. E.g.:
 
-For the Guardian Weekly product, we have one rate plan for each billing frequency/period, i.e.: monthly, quarterly and annually.
+For the Guardian Weekly product, we have one rate plan for each billing frequency/period, i.e.: monthly, quarterly and annually. [add links here+ screenshots?]
 
-For our Newspaper Delivery product, we have rate plans for each selection of days the paper can be delivered, i.e.: Sixday, Saturday, Sunday, Weekend, Everyday.
+For our Newspaper Delivery product, we have rate plans for each selection of days the paper can be delivered, i.e.: Sixday, Saturday, Sunday, Weekend, Everyday. [add links here+ screenshots?]
 
 #### product rate plan charges
 
 Each rate plan contains one or more product rate plan charges, which contains the price and currency.
 
-I believe the reason there can be multiple charges is for de-duplication in the database and re-use of different charges in different plans, e.g.: for our Newspaper Delivery product, we have a charge for each day of the week. Then, each product rateplan will have the charge for the neccessary days assigned to it.
+I believe the reason there can be multiple charges is for de-duplication in the database and re-use of different charges in different plans, e.g.: for our Newspaper Delivery product, we have a charge for each day of the week. Then, each product rateplan will have the charge for the neccessary days assigned to it. [add links here+ screenshots?]
 
 ## Subscription versions and amendments
 
@@ -39,7 +39,7 @@ imo Zuora has some bad descriptions for the following terms providing zero examp
 
 Talk about Zuora's confusing 'active' state even though the rateplans may not be charged until the customerAcceptanceDate comes into
 
-**customerAcceptanceDate** is the day the user begins paying for corresponding subscription version. E.g.: when a user starts their free trial of 14 days with a digital subscription (link to support here), we set the customerAcceptanceDate 14 days in the future so they don't start paying for it yet. 
+**customerAcceptanceDate** is the day the user begins paying for corresponding subscription version. E.g.: when a user starts their free trial of 14 days with a digital subscription (link to support repo code here), we set the customerAcceptanceDate 14 days in the future so they don't start paying for it yet. 
 
 
 ## Querying Zuora's SQL Database using ZOQL
@@ -58,5 +58,9 @@ One of the decisive reasons for choosing Zuora at the Guardian was Zuora 360/z36
 
 ## Useful API endpoints
 
+subscriptions
+billing-preview
+payment-method
 
+[add links here to code where we're using them + screenshots and JSON response bodies?]
 
